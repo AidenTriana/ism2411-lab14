@@ -68,4 +68,11 @@ test_load = pd.read_csv('data/cleaned_sales.csv')
 print('\n--- reload without phrase_dates ---')
 print(test_load.info())
 
+#selfass
+# for me droppingthe rows feels the most ambiguous, as it could lead to loss of potentially valuable data. However, filling missing values with the median or mean is a common practice to maintain the dataset's integrity while minimizing bias.
+
+#someone who didn't know code might not fully understand my comments about what could have been wrong, however, they would understand that I am cleaning the data and making it more usable for analysis. They might also understand that I am trying to make the data more consistent and easier to work with by standardizing column names and data types.
+
+#the most important thing I noticed about this dataset is that there are missing values and inconsistencies in the data types, which can affect the accuracy of any analysis performed on the data. By cleaning the data, I am ensuring that it is more reliable and easier to work with for future analysis.
+
 
